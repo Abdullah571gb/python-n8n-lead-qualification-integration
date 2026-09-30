@@ -1,4 +1,4 @@
-# 🐍 Project 6: Python + n8n Integration — Lead Qualification System
+# 🐍 Project 7: Python + n8n Integration — Lead Qualification System
 
 A hybrid automation system combining a custom Python API with n8n, showing how code and no-code tools can work together in a single seamless pipeline.
 
